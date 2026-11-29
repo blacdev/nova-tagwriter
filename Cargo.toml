@@ -1,0 +1,17 @@
+[package]
+name = "nova-tagwriter"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.82"
+description = "Write ID3v2.3/2.4, Vorbis comments, MP4, WAV/AIFF and APEv2 tags in place, safely and byte-for-byte predictably."
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/blacdev/nova-tagwriter"
+keywords = ["tags", "id3", "metadata", "mp3", "flac"]
+categories = ["multimedia::audio", "parser-implementations"]
+include = ["src/**", "tests/**", "LICENSE", "README.md", "PROVENANCE.md"]
+
+[dependencies]
+
+[profile.release]
+lto = "thin"
