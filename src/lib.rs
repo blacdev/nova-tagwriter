@@ -21,6 +21,12 @@ mod vorbis;
 
 use std::io::{Read, Seek, SeekFrom, Write};
 
+/// The name of an ID3v1 genre by number (`0` is "Blues"), as ID3v1 and ID3v2 tags
+/// store it. `None` past the end of the table.
+pub fn genre_name(index: usize) -> Option<&'static str> {
+    genres::GENRES.get(index).copied()
+}
+
 /// One embedded picture.
 #[derive(Clone)]
 pub struct Picture {

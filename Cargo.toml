@@ -1,6 +1,6 @@
 [package]
 name = "nova-tagwriter"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 rust-version = "1.82"
 description = "Write ID3v2.3/2.4, Vorbis comments, MP4, WAV/AIFF and APEv2 tags in place, safely and byte-for-byte predictably."
